@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MAXBUR - алмазное бурение и резка в Екатеринбурге. Профессиональные услуги по алмазному бурению отверстий от 32мм до 300мм. Выезд по Екатеринбургу и области.">
+    <title>MAXBUR - алмазное бурение и резка в Екатеринбурге | Лучшая цена в городе</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo.png" alt="MAXBUR" class="logo-img" onerror="this.style.display='none'">
+                    <h1 class="logo-text">MAXBUR</h1>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="#pricing">Стоимость</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#stages">Этапы работы</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-contact">
+                    <div class="header-phone">
+                        <svg class="phone-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M18.5 14.46l-3.78-3.78c-1.12-1.12-2.9-1.12-4.02 0l-1.38 1.38c-1.63-0.91-3.22-2.5-4.13-4.13l1.38-1.38c1.12-1.12 1.12-2.9 0-4.02L5.54 1.5c-1.12-1.12-2.9-1.12-4.02 0L1.05 3.97c-1.94 1.94-1.94 5.07 0 7.01 3.05 3.05 7.96 3.05 11.01 0l2.47-2.47c1.12-1.13 1.12-2.91 0-4.05z" fill="currentColor"/>
+                        </svg>
+                        <a href="tel:+79193896181" class="phone-link">+7 919 389-61-81</a>
+                    </div>
+                    <p class="contact-label">связаться</p>
+                </div>
+                <div class="header-buttons">
+                    <a href="https://wa.me/79193896181" class="whatsapp-btn" target="_blank">WhatsApp</a>
+                    <a href="https://t.me/+79193896181" class="telegram-btn" target="_blank">Telegram</a>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero секция - стартовый баннер -->
+    <section class="hero hero-banner" id="home">
+        <div class="hero-banner-container">
+            <!-- Попробуем оба варианта имени файла -->
+            <img src="images/hero-start.jpg" alt="Алмазное бурение профессиональным оборудованием" class="hero-banner-image" 
+                 onerror="this.onerror=null; this.src='images/hero-start.jpg.jpeg'; console.log('Пробую альтернативный путь:', this.src);"
+                 onload="console.log('Изображение загружено:', this.src);">
+            <div class="hero-banner-overlay">
+                <div class="container">
+                    <div class="hero-banner-content">
+                        <!-- Левая панель с текстом -->
+                        <div class="hero-banner-text">
+                            <h1 class="hero-banner-title">
+                                <span>Алмазное бурение</span>
+                                <span>и резка в Екатеринбурге</span>
+                                <span>Лучшая цена в городе</span>
+                            </h1>
+                            <div class="hero-intro">
+                                <p class="hero-greeting">Привет, меня зовут <strong>Максим</strong></p>
+                                <p class="hero-description">Я профессионально занимаюсь алмазным сверлением / бурением любых материалов. Так же есть штат с сотрудниками.</p>
+                            </div>
+                            <ul class="hero-banner-list">
+                                <li>• Опыт работы более 5 лет 👍</li>
+                                <li>• Современное оборудование 💪</li>
+                                <li>• Отверстия от 32 мм до 300 мм 😊</li>
+                                <li>• Точность и высокая скорость работы ⚡️</li>
+                                <li>• Любая форма оплаты 💰</li>
+                            </ul>
+                            <div class="hero-banner-features">
+                                <div class="feature-item">
+                                    <span class="feature-label">бесплатный выезд</span>
+                                    <span class="feature-value">на объект</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-label">консультация</span>
+                                    <span class="feature-value">и расчет</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-label">срочные заказы</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-label">подстроимся под вашу цену</span>
+                                </div>
+                            </div>
+                            <div class="hero-buttons">
+                                <button class="btn-primary hero-banner-btn" data-form="main">ОСТАВИТЬ ЗАЯВКУ</button>
+                                <a href="https://wa.me/79193896181" class="btn-whatsapp" target="_blank">Написать в WhatsApp</a>
+                                <a href="https://t.me/+79193896181" class="btn-telegram" target="_blank">Написать в Telegram</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Статистика под баннером -->
+        <div class="hero-stats-section">
+            <div class="container">
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="5">0</div>
+                        <div class="stat-label">ЛЕТ<br>ОПЫТА РАБОТЫ</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="67">0</div>
+                        <div class="stat-label">+<br>ПОЛОЖИТЕЛЬНЫХ ОТЗЫВОВ</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-count="300">0</div>
+                        <div class="stat-label">MM<br>МАКСИМАЛЬНЫЙ ДИАМЕТР</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="advantages">
+        <div class="container">
+            <div class="advantages-buttons">
+                <div class="advantage-btn">БЕЗ ВЫХОДНЫХ</div>
+                <div class="advantage-btn">СКИДКИ ЗА ОБЪЁМ</div>
+                <div class="advantage-btn">КОНСУЛЬТАЦИЯ БЕСПЛАТНО</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея наших работ -->
+    <section class="works-gallery" id="works">
+        <div class="container">
+            <h2 class="section-title">НАШИ РАБОТЫ</h2>
+            <p class="section-subtitle">Примеры выполненных работ по алмазному бурению и резке</p>
+            <div class="works-grid">
+                <div class="work-item">
+                    <img src="images/work-1.jpeg" alt="Работа 1" onerror="this.style.display='none'">
+                </div>
+                <div class="work-item">
+                    <img src="images/work-2.jpeg" alt="Работа 2" onerror="this.style.display='none'">
+                </div>
+                <div class="work-item">
+                    <img src="images/work-3.jpeg" alt="Работа 3" onerror="this.style.display='none'">
+                </div>
+                <div class="work-item">
+                    <img src="images/work-4.jpeg" alt="Работа 4" onerror="this.style.display='none'">
+                </div>
+                <div class="work-item">
+                    <img src="images/work-5.jpeg" alt="Работа 5" onerror="this.style.display='none'">
+                </div>
+                <div class="work-item">
+                    <img src="images/work-6.jpeg" alt="Работа 6" onerror="this.style.display='none'">
+                </div>
+                <div class="work-item">
+                    <img src="images/work-7.jpeg" alt="Работа 7" onerror="this.style.display='none'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Выезд и условия -->
+    <section class="pro-conditions">
+        <div class="container">
+            <h2 class="section-title">ВЫЕЗД: ПО ГОРОДУ НА ЗАКАЗЫ СУММОЙ ОТ 7 ТЫС. И ПРИГОРОДУ НА ЗАКАЗЫ СУММОЙ ОТ 10 ТЫС</h2>
+            <h2 class="section-title">УСЛОВИЯ ПРИ КОТОРЫХ СТОИМОСТЬ МОЖЕТ БЫТЬ ПОВЫШЕНА</h2>
+            <div class="conditions-table">
+                <div class="conditions-left">
+                    <div class="condition-item">
+                        <span class="condition-number">01</span>
+                        <span class="condition-text">НАЛИЧИЕ ЗАКЛАДНЫХ ДЕТАЛЕЙ, ПОВЫШЕННОЕ СОДЕРЖАНИЕ АРМАТУРЫ, ВЫСОКИЙ КЛАСС БЕТОНА</span>
+                    </div>
+                    <div class="condition-item">
+                        <span class="condition-number">02</span>
+                        <span class="condition-text">ГЛУБИНА БУРЕНИЯ БОЛЕЕ 500 MM</span>
+                    </div>
+                    <div class="condition-item">
+                        <span class="condition-number">03</span>
+                        <span class="condition-text">РАБОТА ПРИ ОТРИЦАТЕЛЬНОЙ ТЕМПЕРАТУРЕ</span>
+                    </div>
+                    <div class="condition-item">
+                        <span class="condition-number">04</span>
+                        <span class="condition-text">РАБОТА НА ВЫСОТЕ ОТ 2 ДО 2,5 МЕТРОВ ОТ ПОЛА</span>
+                    </div>
+                    <div class="condition-item">
+                        <span class="condition-number">05</span>
+                        <span class="condition-text">РАБОТА В СТЕСНЕННЫХ УСЛОВИЯХ</span>
+                    </div>
+                    <div class="condition-item">
+                        <span class="condition-number">06</span>
+                        <span class="condition-text">РАБОТА С ЛЕСОВ</span>
+                    </div>
+                </div>
+                <div class="conditions-right">
+                    <div class="coefficient-item">1,2 - 1,5</div>
+                    <div class="coefficient-item">1,1 - 1,5</div>
+                    <div class="coefficient-item">1,2 - 1,5</div>
+                    <div class="coefficient-item">1,1 - 1,3</div>
+                    <div class="coefficient-item">1,2 - 1,5</div>
+                    <div class="coefficient-item">ИНДИВИДУАЛЬНО</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Стоимость бурения -->
+    <section class="pricing-table" id="pricing">
+        <div class="container">
+            <div class="pricing-header">
+                <h2 class="section-title">ЦЕНЫ</h2>
+                <h3 class="pricing-subtitle">СТОИМОСТЬ АЛМАЗНОГО БУРЕНИЯ ТЕХНОЛОГИЧЕСКИХ ОТВЕРСТИЙ</h3>
+                <a href="price-list.xlsx" class="btn-download" download>СКАЧАТЬ ПРАЙС</a>
+            </div>
+            <div class="pricing-nav">
+                <button class="pricing-nav-btn">БУРЕНИЕ ОТВЕРСТИЙ</button>
+                <button class="pricing-nav-btn">ПОД ВЕНТИЛЯЦИЮ</button>
+                <button class="pricing-nav-btn">ПОД КАНАЛИЗАЦИЮ</button>
+                <button class="pricing-nav-btn">ПОД РЕКУПЕРАТОРЫ</button>
+                <button class="pricing-nav-btn">ПОД СТОЛБЫ</button>
+                <button class="pricing-nav-btn">ПРОДУХИ И ОТДУШИНЫ</button>
+                <button class="pricing-nav-btn">ОТВЕРСТИЯ ПОД ТРУБЫ</button>
+                <button class="pricing-nav-btn">ДЛЯ КОНДИЦИОНЕРА</button>
+                <button class="pricing-nav-btn">В ПЕРЕКРЫТИЯХ</button>
+                <button class="pricing-nav-btn">ДЛЯ ПОДРОЗЕТНИКОВ</button>
+                <button class="pricing-nav-btn">ОТВЕРСТИЯ ПОД УГЛОМ 45 ГРАДУСОВ</button>
+            </div>
+            <div class="pricing-table-header">
+                <div class="pricing-col-header">ДИАМЕТР ОТВЕРСТИЯ</div>
+                <div class="pricing-col-header">ЦЕНА ЗА ПОГОННЫЙ СМ В КИРПИЧЕ/БЕТОНЕ</div>
+                <div class="pricing-col-header">ЦЕНА ЗА ПОГОННЫЙ СМ В Ж/БЕТОНЕ</div>
+            </div>
+            <div class="pricing-table-content">
+                <div class="pricing-column">
+                    <div class="pricing-row">
+                        <div class="pricing-number">01</div>
+                        <div class="pricing-diameter">10-40MM</div>
+                        <div class="pricing-price grey-bg">30 РУБ.</div>
+                        <div class="pricing-price">30 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">02</div>
+                        <div class="pricing-diameter">50MM</div>
+                        <div class="pricing-price grey-bg">30 РУБ.</div>
+                        <div class="pricing-price">30 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">03</div>
+                        <div class="pricing-diameter">60-70MM</div>
+                        <div class="pricing-price grey-bg">30 РУБ.</div>
+                        <div class="pricing-price">30 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">04</div>
+                        <div class="pricing-diameter">80-100MM</div>
+                        <div class="pricing-price grey-bg">35 РУБ.</div>
+                        <div class="pricing-price">35 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">05</div>
+                        <div class="pricing-diameter">120-130MM</div>
+                        <div class="pricing-price grey-bg">45 РУБ.</div>
+                        <div class="pricing-price">45 РУБ.</div>
+                    </div>
+                </div>
+                <div class="pricing-column">
+                    <div class="pricing-row">
+                        <div class="pricing-number">06</div>
+                        <div class="pricing-diameter">150-160MM</div>
+                        <div class="pricing-price grey-bg">54 РУБ.</div>
+                        <div class="pricing-price">54 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">07</div>
+                        <div class="pricing-diameter">170MM</div>
+                        <div class="pricing-price grey-bg">56 РУБ.</div>
+                        <div class="pricing-price">56 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">08</div>
+                        <div class="pricing-diameter">180MM</div>
+                        <div class="pricing-price grey-bg">60 РУБ.</div>
+                        <div class="pricing-price">60 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">09</div>
+                        <div class="pricing-diameter">200MM</div>
+                        <div class="pricing-price grey-bg">66 РУБ.</div>
+                        <div class="pricing-price">66 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">10</div>
+                        <div class="pricing-diameter">220MM</div>
+                        <div class="pricing-price grey-bg">70 РУБ.</div>
+                        <div class="pricing-price">70 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">11</div>
+                        <div class="pricing-diameter">250MM</div>
+                        <div class="pricing-price grey-bg">73 РУБ.</div>
+                        <div class="pricing-price">73 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">12</div>
+                        <div class="pricing-diameter">270MM</div>
+                        <div class="pricing-price grey-bg">85 РУБ.</div>
+                        <div class="pricing-price">85 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">13</div>
+                        <div class="pricing-diameter">300MM</div>
+                        <div class="pricing-price grey-bg">90 РУБ.</div>
+                        <div class="pricing-price">90 РУБ.</div>
+                    </div>
+                    <div class="pricing-row">
+                        <div class="pricing-number">14</div>
+                        <div class="pricing-diameter">350MM</div>
+                        <div class="pricing-price grey-bg">140 РУБ.</div>
+                        <div class="pricing-price">140 РУБ.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Стоимость резки проемов -->
+    <section class="cutting-pricing">
+        <div class="container">
+            <h2 class="section-title">ЦЕНЫ</h2>
+            <h3 class="pricing-subtitle">СТОИМОСТЬ АЛМАЗНОЙ РЕЗКИ ПРОЁМОВ</h3>
+            <div class="cutting-pricing-grid">
+                <div class="cutting-price-item">
+                    <div class="cutting-number">01</div>
+                    <div class="cutting-diameter">80-100MM</div>
+                    <div class="cutting-price-box">ОТ 9 000</div>
+                </div>
+                <div class="cutting-price-item">
+                    <div class="cutting-number">02</div>
+                    <div class="cutting-diameter">110-120MM</div>
+                    <div class="cutting-price-box">ОТ 10 000</div>
+                </div>
+                <div class="cutting-price-item">
+                    <div class="cutting-number">03</div>
+                    <div class="cutting-diameter">130-140MM</div>
+                    <div class="cutting-price-box">ОТ 12 000</div>
+                </div>
+                <div class="cutting-price-item">
+                    <div class="cutting-number">04</div>
+                    <div class="cutting-diameter">150-160MM</div>
+                    <div class="cutting-price-box">ОТ 14 000</div>
+                </div>
+                <div class="cutting-price-item">
+                    <div class="cutting-number">05</div>
+                    <div class="cutting-diameter">170-180MM</div>
+                    <div class="cutting-price-box">ОТ 16 000</div>
+                </div>
+            </div>
+            <h3 class="pricing-subtitle">СТОИМОСТЬ АЛМАЗНОЙ РЕЗКИ ПРОЕМОВ С УСИЛЕНИЕМ</h3>
+        </div>
+    </section>
+
+    <!-- Алмазная резка проемов -->
+    <section class="cutting-openings">
+        <div class="container">
+            <h2 class="section-title">РЕЖЕМ - ВСЁ</h2>
+            <div class="cutting-gallery">
+                <div class="cutting-image">
+                    <img src="images/cutting-1.jpg" alt="Резка проемов" onerror="this.style.display='none'">
+                </div>
+                <div class="cutting-image">
+                    <img src="images/cutting-2.jpg" alt="Резка проемов" onerror="this.style.display='none'">
+                </div>
+                <div class="cutting-image">
+                    <img src="images/cutting-3.jpg" alt="Резка проемов" onerror="this.style.display='none'">
+                </div>
+                <div class="cutting-image">
+                    <img src="images/cutting-4.jpg" alt="Резка проемов" onerror="this.style.display='none'">
+                </div>
+            </div>
+            <div class="cutting-services">
+                <div class="cutting-service-tag">РЕЗКА ПРОЁМОВ В ПОЛУ ПЕРЕКРЫТИЯ ПОД КОММУНИКАЦИИ</div>
+                <div class="cutting-service-tag">РАСШИРЕНИЯ СУЩЕСТВУЮЩИХ ДВЕРНЫХ И ОКОННЫХ ПРОЕМОВ</div>
+                <div class="cutting-service-tag">ДВЕРНЫЕ ПРОЕМЫ В СТЕНАХ</div>
+                <div class="cutting-service-tag">ДЕМОНТАЖ И СНОС СТЕН</div>
+                <div class="cutting-service-tag">В КИРПИЧНЫХ СТЕНАХ В ЖЕЛЕЗОБЕТОННЫХ СТЕНАХ</div>
+                <div class="cutting-service-tag">РЕЗКА ПРОЕМОВ С МЕТАЛЛОУСЕЛЕНИЕМ</div>
+                <div class="cutting-service-tag">ПРОЁМЫ В ПЕРЕКРЫТИЯХ</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Алмазная резка проемов с усилением -->
+    <section class="cutting-reinforced">
+        <div class="container">
+            <h2 class="section-title">РЕЖЕМ</h2>
+            <h3 class="cutting-main-title">АЛМАЗНАЯ РЕЗКА ПРОЕМОВ</h3>
+            <p class="cutting-subtitle">С МЕТАЛЛОУСИЛЕНИЕМ И БЕЗ</p>
+            <div class="cutting-reinforced-gallery">
+                <div class="reinforced-image">
+                    <img src="images/work-1.jpeg" alt="Алмазная резка проемов" onerror="this.style.display='none'">
+                </div>
+            </div>
+            <div class="before-after">
+                <div class="before-section">
+                    <h4>ДО</h4>
+                    <img src="images/before.jpg" alt="До работ" onerror="this.style.display='none'">
+                </div>
+                <div class="after-section">
+                    <h4>ПОСЛЕ</h4>
+                    <img src="images/after.jpg" alt="После работ" onerror="this.style.display='none'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Бурим -->
+    <section class="drilling-services">
+        <div class="container">
+            <h2 class="section-title">БУРИМ - ВСЁ</h2>
+            <div class="drilling-gallery">
+                <div class="drilling-image">
+                    <img src="images/drilling-1.jpg" alt="Бурение отверстий" onerror="this.style.display='none'">
+                </div>
+                <div class="drilling-image">
+                    <img src="images/drilling-2.jpg" alt="Бурение отверстий" onerror="this.style.display='none'">
+                </div>
+                <div class="drilling-image">
+                    <img src="images/drilling-3.jpg" alt="Бурение отверстий" onerror="this.style.display='none'">
+                </div>
+                <div class="drilling-image">
+                    <img src="images/drilling-4.jpg" alt="Бурение отверстий" onerror="this.style.display='none'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Видео секция -->
+    <section class="video-section" id="video">
+        <div class="container">
+            <h2 class="section-title">РАБОТА В ДЕЙСТВИИ</h2>
+            <div class="video-container">
+                <!-- Видео наших работ -->
+                <video class="main-video" controls>
+                    <source src="videos/work-video.mp4" type="video/mp4">
+                    <p>Ваш браузер не поддерживает видео. <a href="videos/work-video.mp4">Скачайте видео</a>.</p>
+                </video>
+                
+                <!-- Вариант 2: YouTube (раскомментируйте, если используете YouTube) -->
+                <!-- 
+                <div class="video-embed">
+                    <iframe src="https://www.youtube.com/embed/ВАШ_КОД_ВИДЕО" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+                -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма расчета стоимости -->
+    <section class="calculation-form">
+        <div class="container">
+            <h2 class="section-title">Рассчет стоимости</h2>
+            <p class="section-subtitle">Фиксированная цена!</p>
+            <form class="form" id="calculationForm">
+                <div class="form-group">
+                    <label for="service">Услуга *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Выберите услугу</option>
+                        <option value="diamond-cutting">Алмазная резка</option>
+                        <option value="diamond-drilling">Алмазное бурение</option>
+                        <option value="opening-expansion">Расширение проёмов</option>
+                        <option value="opening-reinforcement">Усиление проёмов</option>
+                        <option value="wall-dismantling">Демонтаж стены</option>
+                        <option value="kiv-installation">Установка КИВ</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="material">Конструкция *</label>
+                    <select id="material" name="material" required>
+                        <option value="">Выберите материал</option>
+                        <option value="brick">Кирпич</option>
+                        <option value="concrete">Бетон</option>
+                        <option value="monolith">Монолит</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="address">Адрес проведения работ</label>
+                    <input type="text" id="address" name="address" placeholder="Адрес проведения работ">
+                </div>
+                <div class="form-group">
+                    <label for="task">Задача</label>
+                    <textarea id="task" name="task" rows="3" placeholder="Кратко опишите задачу"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="name">Ваше имя *</label>
+                    <input type="text" id="name" name="name" required placeholder="Ваше имя">
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+7 999 999 99 99">
+                </div>
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="privacy" name="privacy" required>
+                        <span>Я согласен с <a href="#privacy-policy" target="_blank">политикой конфиденциальности</a></span>
+                    </label>
+                </div>
+                <button type="submit" class="btn-primary">Узнать стоимость</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">О НАС</h2>
+            <div class="about-content">
+                <div class="about-person">
+                    <div class="person-photo">
+                        <img src="images/team-leader.jpg" alt="Максим" id="teamLeaderPhoto" onerror="this.style.display='none'">
+                    </div>
+                    <h3 class="person-name" id="teamLeaderName">Максим</h3>
+                    <p class="person-quote" id="teamLeaderQuote">"Подстроимся под желание заказчика и вашу цену. Работаем на совесть и всегда оправдываем доверие заказчиков."</p>
+                </div>
+                <div class="about-text">
+                    <h2 class="about-company-title">О компании MAXBUR</h2>
+                    <p class="about-intro">Наша компания была основана в <strong>2021 году</strong> и специализируется на алмазной резке и бурении отверстий в бетоне.</p>
+                    <p>Наше предприятие оснащено современным оборудованием и укомплектовано специалистами с большим опытом.</p>
+                    <h3>Наши преимущества:</h3>
+                    <ul class="about-advantages">
+                        <li>✅ Выполняем алмазную резку, сверление отверстий в кирпиче, бетоне, пробивание проемов</li>
+                        <li>✅ Ответственность и высокое качество – выполняем работу по договору в оговорённые сроки</li>
+                        <li>✅ Соблюдение сметной документации и подписание заказчиком актов о выполненных работах</li>
+                        <li>✅ Работаем на совесть и всегда оправдываем доверие заказчиков</li>
+                        <li>✅ Подстроимся под желание заказчика и вашу цену</li>
+                    </ul>
+                    <h3>Наши клиенты:</h3>
+                    <p>Частные заказчики, юридические лица, застройщики, подрядчики. Возможно сотрудничество с фирмами, которые занимаются электрикой, сантехникой, вентиляцией.</p>
+                    <p class="about-motto"><strong>Берусь за самые сложные работы. Так как выезжаю на объекты сам без посредников.</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Список услуг -->
+    <section class="services-list">
+        <div class="container">
+            <h2 class="section-title">Наши услуги</h2>
+            <div class="services-grid">
+                <div class="service-item-card">
+                    <h3>Бурение отверстий</h3>
+                    <p>Для прокладки инженерных коммуникаций (водопровод, канализация, электричество) 💦</p>
+                    <p class="service-diameter">Диаметр: от 32 мм до 300 мм</p>
+                </div>
+                <div class="service-item-card">
+                    <h3>Создание и расширение проемов</h3>
+                    <p>В стенах любой сложности ⚒️</p>
+                </div>
+                <div class="service-item-card">
+                    <h3>Любые другие отверстия</h3>
+                    <p>По вашим требованиям 😊</p>
+                </div>
+            </div>
+            <div class="service-features">
+                <h3>Дополнительные возможности:</h3>
+                <ul class="services-list-items">
+                    <li>✅ Выезжаю бесплатно для осмотра объекта</li>
+                    <li>✅ Провожу консультации и расчет, составляю смету</li>
+                    <li>✅ Беру срочные заказы</li>
+                    <li>✅ Подстроимся под вашу цену</li>
+                    <li>✅ Ездим по Екатеринбургу и ближайшие города, СНТ, дачные поселки, другие города</li>
+                    <li>✅ Возможен выезд за Свердловскую область</li>
+                </ul>
+            </div>
+            <div class="service-guarantee">
+                <p><strong>Гарантирую качество и соблюдение сроков выполнения работ. ✅</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">всегда на связи</h2>
+            <p class="contact-description">Звоните или пишите мне прямо сейчас для получения консультации и заказа услуг. Некоторым неудобно звонить, хотят просто цену узнать - можете написать в WhatsApp или Telegram, я прочту и отвечу всем.</p>
+            <div class="contact-buttons">
+                <a href="tel:+79193896181" class="btn-primary">Позвонить</a>
+                <a href="https://wa.me/79193896181" class="btn-whatsapp" target="_blank">Написать в WhatsApp</a>
+                <a href="https://t.me/+79193896181" class="btn-telegram" target="_blank">Написать в Telegram</a>
+            </div>
+            <p class="contact-phone">Телефон: <a href="tel:+79193896181">+7 919 389-61-81</a></p>
+        </div>
+    </section>
+
+    <!-- Этапы работы -->
+    <section class="stages" id="stages">
+        <div class="container">
+            <h2 class="section-title">Как строится наша работа шаг за шагом</h2>
+            <div class="stages-grid">
+                <div class="stage-item">
+                    <div class="stage-number">01</div>
+                    <h3>Есть контакт</h3>
+                    <p>Обсуждение деталей с менеджером по телефону, Согласование стоимости</p>
+                </div>
+                <div class="stage-item">
+                    <div class="stage-number">02</div>
+                    <h3>Выезд на объект</h3>
+                    <p>После согласования стоимости мы выезжаем на объект и приступаем к работе</p>
+                </div>
+                <div class="stage-item">
+                    <div class="stage-number">03</div>
+                    <h3>договор</h3>
+                    <p>мы работаем по наличному и безналичному расчету. без ндс</p>
+                </div>
+                <div class="stage-item">
+                    <div class="stage-number">04</div>
+                    <h3>оплата</h3>
+                    <p>выезд по городу осуществляется бесплатно на заказы от 7 тысяч рублей</p>
+                </div>
+                <div class="stage-item">
+                    <div class="stage-number">05</div>
+                    <h3>Всё готово</h3>
+                    <p>После оказания услуги мы подписываем акт о завершении работ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества компании -->
+    <section class="company-advantages">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают MAXBUR?</h2>
+            <p class="section-subtitle">Мы работаем на совесть и всегда оправдываем доверие заказчиков</p>
+            <p class="company-motto">Лучшая цена в городе. Берусь за самые сложные работы. Выезжаю на объекты сам без посредников.</p>
+            <div class="advantages-list">
+                <div class="advantage-card">
+                    <h3>Опыт работы более 5 лет</h3>
+                    <p>Профессиональное алмазное бурение и резка</p>
+                </div>
+                <div class="advantage-card">
+                    <h3>Современное оборудование</h3>
+                    <p>Отверстия от 32 мм до 300 мм</p>
+                </div>
+                <div class="advantage-card">
+                    <h3>Точность и скорость</h3>
+                    <p>Гарантия качества и соблюдение сроков</p>
+                </div>
+                <div class="advantage-card">
+                    <h3>Любая форма оплаты</h3>
+                    <p>Работаем по договору</p>
+                </div>
+                <div class="advantage-card">
+                    <h3>Бесплатный выезд</h3>
+                    <p>На объект для осмотра и консультации</p>
+                </div>
+                <div class="advantage-card">
+                    <h3>Подстроимся под вашу цену</h3>
+                    <p>Срочные заказы принимаем</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма обратной связи -->
+    <section class="feedback-form">
+        <div class="container">
+            <h2 class="section-title">Отправьте заявку на расчёт и мы перезвоним вам в течении 24 часов</h2>
+            <form class="form" id="feedbackForm">
+                <div class="form-group">
+                    <input type="text" id="feedbackName" name="name" required placeholder="Ваше имя">
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="feedbackPhone" name="phone" required placeholder="Телефон">
+                </div>
+                <button type="submit" class="btn-primary">Сделать расчёт</button>
+                <p class="form-note">Нажимая на кнопку «сделать расчёт» вы соглашаетесь с Политикой конфиденциальности</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer" id="privacy-policy">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MAXBUR</h3>
+                    <p class="footer-address" id="footerAddress">Екатеринбург и область</p>
+                    <p class="footer-company">Основана в 2021 году</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><a href="tel:+79193896181" id="footerPhone">+7 919 389-61-81</a></p>
+                    <div class="footer-social-buttons">
+                        <a href="https://wa.me/79193896181" class="footer-whatsapp" target="_blank">WhatsApp</a>
+                        <a href="https://t.me/+79193896181" class="footer-telegram" target="_blank">Telegram</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Навигация</h3>
+                    <ul class="footer-nav">
+                        <li><a href="#stages">Этапы работы</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#pricing">Стоимость</a></li>
+                        <li><a href="#contact">Связаться</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Отзывы</h3>
+                    <div class="social-links">
+                        <a href="https://www.avito.ru/user/50b353157f5ab29ea7c9be1d8e49f912/profile?src=sharing" class="social-link" target="_blank">67+ отзывов на Avito</a>
+                        <a href="https://t.me/+79193896181" class="social-link" target="_blank">Telegram</a>
+                        <a href="https://wa.me/79193896181" class="social-link" target="_blank">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p><a href="#privacy-policy">Политика конфиденциальности</a></p>
+                <p class="footer-credit">Сайт создан бутик студией NR DIGITAL GROUP</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно успешной отправки -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Благодарим Вас за обращение.</h2>
+            <p>Наш менеджер скоро свяжется с вами!</p>
+        </div>
+    </div>
+
+    <!-- Плавающая кнопка звонка -->
+    <a href="tel:+79193896181" class="floating-call-btn" aria-label="Позвонить">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M22 16.92v3.02a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3.02a2 2 0 0 1 2 1.72c.126.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.574 2.81.7a2 2 0 0 1 1.72 2.03z" fill="white"/>
+        </svg>
+    </a>
+
+    <script src="config.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

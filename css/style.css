@@ -1,0 +1,1765 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #181818;
+    --secondary-color: #ff6000; /* Оранжевый как на оригинале */
+    --text-color: #181818;
+    --bg-color: #fff;
+    --light-bg: #f2f2f2; /* Серый фон header */
+    --light-bg-2: #eff0f2;
+    --dark-card: #2a2a2a; /* Темно-серый для карточек услуг */
+    --border-color: #ddd;
+    --font-main: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--text-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+    margin: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка */
+.header {
+    background: var(--light-bg);
+    color: var(--text-color);
+    padding: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+
+.header-content {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 60px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #d32f2f; /* Красный как на оригинале */
+    margin: 0;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin: 0;
+}
+
+.nav-list a {
+    color: var(--text-color);
+    text-decoration: none;
+    transition: color 0.3s;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.nav-list a:hover {
+    color: var(--secondary-color);
+}
+
+.header-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.header-phone {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.phone-icon {
+    width: 20px;
+    height: 20px;
+    color: var(--text-color);
+}
+
+.phone-link {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.contact-label {
+    font-size: 0.75rem;
+    color: #666;
+    margin: 0;
+    text-transform: lowercase;
+}
+
+.whatsapp-btn {
+    background: linear-gradient(135deg, #25D366 0%, #20BA5A 100%);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+.whatsapp-btn:hover {
+    background: linear-gradient(135deg, #20BA5A 0%, #1DA851 100%);
+    transform: translateY(-2px);
+}
+
+.telegram-btn {
+    background: linear-gradient(135deg, #0088cc 0%, #0077b5 100%);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+.telegram-btn:hover {
+    background: linear-gradient(135deg, #0077b5 0%, #0066a3 100%);
+    transform: translateY(-2px);
+}
+
+.header-buttons {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.btn-telegram {
+    background: linear-gradient(135deg, #0088cc 0%, #0077b5 100%);
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-telegram:hover {
+    background: linear-gradient(135deg, #0077b5 0%, #0066a3 100%);
+    transform: translateY(-2px);
+}
+
+.btn-whatsapp {
+    background: linear-gradient(135deg, #25D366 0%, #20BA5A 100%);
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-whatsapp:hover {
+    background: linear-gradient(135deg, #20BA5A 0%, #1DA851 100%);
+    transform: translateY(-2px);
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.contact-phone {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    color: #fff;
+}
+
+.contact-phone a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+    transition: border-color 0.3s;
+}
+
+.contact-phone a:hover {
+    border-bottom-color: #fff;
+}
+
+.footer-social-buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.footer-whatsapp,
+.footer-telegram {
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+}
+
+.footer-whatsapp {
+    background: linear-gradient(135deg, #25D366 0%, #20BA5A 100%);
+    color: #fff;
+}
+
+.footer-telegram {
+    background: linear-gradient(135deg, #0088cc 0%, #0077b5 100%);
+    color: #fff;
+}
+
+.footer-whatsapp:hover,
+.footer-telegram:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    gap: 5px;
+}
+
+.mobile-menu-toggle span {
+    width: 25px;
+    height: 3px;
+    background: var(--text-color);
+    transition: all 0.3s;
+}
+
+/* Hero секция - стартовый баннер */
+.hero {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.hero-banner {
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-banner-container {
+    position: relative;
+    width: 100%;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-banner-image {
+    width: 100%;
+    height: 100%;
+    min-height: 600px;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: block;
+}
+
+.hero-banner-overlay {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 50%, transparent 70%);
+}
+
+.hero-banner-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    width: 100%;
+    padding: 3rem 0;
+}
+
+.hero-banner-text {
+    background: rgba(30, 50, 80, 0.95);
+    padding: 3rem;
+    border-radius: 15px;
+    max-width: 500px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.hero-banner-title {
+    color: #fff;
+    font-size: 2.5rem;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+
+.hero-banner-title span {
+    display: block;
+}
+
+.hero-intro {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero-greeting {
+    color: #ffd700;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.hero-greeting strong {
+    color: #fff;
+    font-size: 1.4rem;
+}
+
+.hero-description {
+    color: #fff;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.hero-banner-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+    color: #fff;
+    font-size: 1.1rem;
+    line-height: 2;
+}
+
+.hero-banner-list li {
+    margin-bottom: 0.5rem;
+}
+
+.hero-banner-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-label {
+    color: #ffd700;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.feature-value {
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.hero-banner-btn {
+    width: 100%;
+    padding: 1.2rem 2rem;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+}
+
+.hero-stats-section {
+    background: var(--light-bg);
+    padding: 2rem 0;
+    border-top: 3px solid var(--secondary-color);
+}
+
+.hero-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    text-align: center;
+}
+
+/* Статистика */
+.stat-item {
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--text-color);
+    margin-bottom: 0.5rem;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    color: var(--text-color);
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+/* Преимущества */
+.advantages {
+    padding: 2rem 0;
+    background: var(--light-bg-2);
+}
+
+.advantages-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.advantage-btn {
+    background: #fff;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 600;
+    color: var(--text-color);
+    border: 2px solid var(--secondary-color);
+    transition: all 0.3s;
+}
+
+.advantage-btn:hover {
+    background: var(--secondary-color);
+    color: #fff;
+}
+
+/* Заголовки с PRO */
+.section-title-pro {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--text-color);
+    font-weight: 900;
+}
+
+.pro-gradient {
+    background: linear-gradient(135deg, #ff6000 0%, #ffd700 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Услуги - карусель */
+.services {
+    padding: 4rem 0;
+    background: #fff;
+}
+
+.services-carousel {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.carousel-container {
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.service-card {
+    min-width: 100%;
+    background: var(--dark-card);
+    padding: 3rem 2rem;
+    border-radius: 15px;
+    position: relative;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('../images/service-bg.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.service-card-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #fff;
+}
+
+.service-card-logo {
+    margin: 2rem 0;
+}
+
+.service-card-logo img {
+    width: 200px;
+    height: auto;
+}
+
+.service-card-info {
+    margin-top: 2rem;
+}
+
+.service-card-info p {
+    margin: 1rem 0;
+    font-size: 1.1rem;
+}
+
+.info-label {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+.info-value {
+    color: #fff;
+}
+
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 10;
+    padding: 0;
+}
+
+.carousel-arrow-left {
+    left: -60px;
+}
+
+.carousel-arrow-right {
+    right: -60px;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 2rem;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #c7c7c7;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.dot.active {
+    background: var(--secondary-color);
+}
+
+/* PRO условия */
+.pro-conditions {
+    padding: 4rem 0;
+    background: var(--light-bg);
+}
+
+.conditions-table {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 2rem auto;
+}
+
+.conditions-left {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.condition-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.condition-item:last-child {
+    border-bottom: none;
+}
+
+.condition-number {
+    font-weight: 700;
+    color: var(--secondary-color);
+    min-width: 40px;
+}
+
+.condition-text {
+    flex: 1;
+    color: var(--text-color);
+}
+
+.conditions-right {
+    background: var(--light-bg);
+    padding: 2rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.coefficient-item {
+    padding: 1rem;
+    background: #fff;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+/* Таблица прайса */
+.pricing-table {
+    padding: 4rem 0;
+    background: #fff;
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.pricing-subtitle {
+    font-size: 1.5rem;
+    color: var(--text-color);
+    margin: 1rem 0;
+    font-weight: 600;
+}
+
+.btn-download {
+    display: inline-block;
+    text-decoration: none;
+    background: linear-gradient(135deg, #ff6000 0%, #ff4500 100%);
+    color: #fff;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: all 0.3s;
+}
+
+.btn-download:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 96, 0, 0.3);
+}
+
+.pricing-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.pricing-nav-btn {
+    background: #fff;
+    border: 2px solid var(--secondary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+    color: var(--text-color);
+}
+
+.pricing-nav-btn:hover,
+.pricing-nav-btn.active {
+    background: var(--secondary-color);
+    color: #fff;
+}
+
+.pricing-table-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    background: var(--light-bg);
+    padding: 1rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.pricing-table-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.pricing-column {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pricing-row {
+    display: grid;
+    grid-template-columns: 50px 1fr 1fr 1fr;
+    gap: 1rem;
+    align-items: center;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pricing-row:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.pricing-number {
+    font-weight: 700;
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+}
+
+.pricing-diameter {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.pricing-price {
+    text-align: center;
+    padding: 0.5rem;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.pricing-price.grey-bg {
+    background: var(--light-bg);
+}
+
+/* Стоимость резки */
+.cutting-pricing {
+    padding: 4rem 0;
+    background: var(--light-bg);
+}
+
+.cutting-pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.cutting-price-item {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.cutting-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+.cutting-diameter {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.cutting-price-box {
+    background: var(--light-bg);
+    padding: 1rem;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+/* Галерея резки */
+.cutting-openings {
+    padding: 4rem 0;
+    background: #fff;
+}
+
+.cutting-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.cutting-image {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.cutting-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.cutting-services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+    justify-content: center;
+}
+
+.cutting-service-tag {
+    background: var(--light-bg);
+    padding: 0.8rem 1.5rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    border: 2px solid var(--secondary-color);
+}
+
+/* Резка с усилением */
+.cutting-reinforced {
+    padding: 4rem 0;
+    background: var(--light-bg);
+}
+
+.cutting-main-title {
+    font-size: 3rem;
+    text-align: center;
+    margin: 1rem 0;
+    color: var(--text-color);
+    font-weight: 900;
+}
+
+.cutting-main-title .pro-gradient {
+    font-size: 3rem;
+}
+
+.cutting-subtitle {
+    text-align: center;
+    font-size: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 2rem;
+}
+
+.cutting-reinforced-gallery {
+    max-width: 900px;
+    margin: 2rem auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.reinforced-image {
+    width: 100%;
+    position: relative;
+}
+
+.reinforced-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.before-after {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin: 2rem 0;
+    position: relative;
+}
+
+.before-section,
+.after-section {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.before-section h4,
+.after-section h4 {
+    position: absolute;
+    top: 20px;
+    font-size: 3rem;
+    font-weight: 900;
+    z-index: 2;
+    color: var(--text-color);
+}
+
+.before-section h4 {
+    left: 20px;
+}
+
+.after-section h4 {
+    right: 20px;
+}
+
+.before-section img,
+.after-section img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Галерея бурения */
+.drilling-services {
+    padding: 4rem 0;
+    background: #fff;
+}
+
+.drilling-gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.drilling-image {
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.drilling-image:hover {
+    transform: translateY(-5px);
+}
+
+.drilling-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Галерея наших работ */
+.works-gallery {
+    padding: 4rem 0;
+    background: #fff;
+}
+
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.work-item {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    aspect-ratio: 4/3;
+}
+
+.work-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.work-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+
+/* Видео секция */
+.video-section {
+    padding: 4rem 0;
+    background: var(--light-bg);
+}
+
+.video-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.main-video {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: #000;
+}
+
+.video-embed {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 */
+    height: 0;
+    overflow: hidden;
+}
+
+.video-embed iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Формы */
+.calculation-form,
+.feedback-form {
+    padding: 4rem 0;
+    background: #fff;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+.section-subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 2rem;
+}
+
+.form {
+    max-width: 600px;
+    margin: 0 auto;
+    background: var(--light-bg);
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: var(--font-main);
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: auto;
+    margin-top: 0.2rem;
+}
+
+.checkbox-label a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.checkbox-label a:hover {
+    text-decoration: underline;
+}
+
+.form-note {
+    font-size: 0.9rem;
+    color: #666;
+    text-align: center;
+    margin-top: 1rem;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ff6000 0%, #ff4500 100%);
+    color: #fff;
+    padding: 1rem 2.5rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #ff4500 0%, #ff3000 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 96, 0, 0.3);
+}
+
+/* О нас */
+.about {
+    padding: 4rem 0;
+    background: var(--light-bg);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.about-person {
+    text-align: center;
+}
+
+.about-company-title {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.about-advantages {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+.about-advantages li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    color: var(--text-color);
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.about-motto {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-top: 2rem;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.service-item-card {
+    background: var(--light-bg);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-item-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-item-card h3 {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+}
+
+.service-item-card p {
+    color: var(--text-color);
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+}
+
+.service-diameter {
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-top: 1rem;
+}
+
+.service-features {
+    margin: 2rem 0;
+    padding: 2rem;
+    background: var(--light-bg);
+    border-radius: 10px;
+}
+
+.service-features h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.service-guarantee {
+    text-align: center;
+    padding: 2rem;
+    background: linear-gradient(135deg, var(--primary-color) 0%, #ff4500 100%);
+    color: #fff;
+    border-radius: 10px;
+    margin-top: 2rem;
+    font-size: 1.2rem;
+}
+
+.service-card-desc {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+}
+
+.person-photo {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 1rem;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid var(--secondary-color);
+}
+
+.person-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.person-name {
+    font-size: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.person-quote {
+    font-style: italic;
+    color: #666;
+    font-size: 1rem;
+}
+
+.about-text h3 {
+    font-size: 1.3rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.about-text h2 {
+    font-size: 2rem;
+    color: var(--secondary-color);
+    margin-top: 2rem;
+    font-weight: 900;
+}
+
+.about-intro {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+/* Список услуг */
+.services-list {
+    padding: 4rem 0;
+    background: #fff;
+}
+
+.services-list-items {
+    list-style: none;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.services-list-items li {
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    background: var(--light-bg);
+    border-left: 4px solid var(--secondary-color);
+    border-radius: 5px;
+}
+
+/* Контакты */
+.contact {
+    padding: 4rem 0;
+    background: var(--primary-color);
+    color: #fff;
+    text-align: center;
+}
+
+.contact .section-title {
+    color: #fff;
+}
+
+.contact-description {
+    max-width: 600px;
+    margin: 0 auto 2rem;
+    font-size: 1.1rem;
+    color: #ccc;
+}
+
+.whatsapp-link {
+    background: #25D366;
+}
+
+.whatsapp-link:hover {
+    background: #20ba5a;
+}
+
+/* Этапы работы */
+.stages {
+    padding: 4rem 0;
+    background: var(--light-bg);
+}
+
+.stages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.stage-item {
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.stage-number {
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.stage-item h3 {
+    font-size: 1.3rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.stage-item p {
+    color: #666;
+}
+
+/* Преимущества компании */
+.company-advantages {
+    padding: 4rem 0;
+    background: #fff;
+}
+
+.company-motto {
+    text-align: center;
+    font-size: 1.3rem;
+    color: var(--text-color);
+    margin: 2rem 0;
+    font-weight: 600;
+}
+
+.advantages-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.advantage-card {
+    background: var(--light-bg);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid var(--secondary-color);
+}
+
+.advantage-card h3 {
+    color: var(--text-color);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* Футер */
+.footer {
+    background: var(--primary-color);
+    color: #fff;
+    padding: 3rem 0 1rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.footer-section p,
+.footer-section a {
+    color: #ccc;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a:hover {
+    color: var(--secondary-color);
+}
+
+.footer-nav {
+    list-style: none;
+}
+
+.footer-nav li {
+    margin-bottom: 0.5rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.social-link {
+    padding: 0.5rem 1rem;
+    background: rgba(255,255,255,0.1);
+    border-radius: 5px;
+    transition: background 0.3s;
+    color: #ccc;
+}
+
+.social-link:hover {
+    background: var(--secondary-color);
+    color: #fff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #999;
+}
+
+.footer-bottom a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-bottom a:hover {
+    color: var(--secondary-color);
+}
+
+/* Модальное окно */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 3rem;
+    border-radius: 10px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #999;
+    transition: color 0.3s;
+}
+
+.modal-close:hover {
+    color: var(--primary-color);
+}
+
+.modal-content h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.modal-content p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+/* Плавающая кнопка звонка */
+.floating-call-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #ff6000 0%, #ffd700 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(255, 96, 0, 0.4);
+    z-index: 1000;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+.floating-call-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(255, 96, 0, 0.6);
+}
+
+/* Адаптивность */
+@media (max-width: 1199px) {
+    .hero-banner-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-banner-text {
+        max-width: 100%;
+    }
+    
+    .carousel-arrow-left {
+        left: 10px;
+    }
+    
+    .carousel-arrow-right {
+        right: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+    }
+
+    .nav.active {
+        display: block;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--light-bg);
+        padding: 1rem;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    }
+    
+    .nav.active .nav-list {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .mobile-menu-toggle {
+        display: flex;
+    }
+
+    .mobile-menu-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    
+    .mobile-menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .mobile-menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+    }
+
+    .header-phone,
+    .header-whatsapp {
+        display: none;
+    }
+
+    .hero-banner-title {
+        font-size: 2rem;
+    }
+    
+    .hero-banner-text {
+        padding: 2rem;
+    }
+    
+    .hero-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-banner-features {
+        grid-template-columns: 1fr;
+    }
+    
+    .pricing-table-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .conditions-table {
+        grid-template-columns: 1fr;
+    }
+    
+    .cutting-gallery,
+    .drilling-gallery,
+    .works-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .before-after {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title-pro {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 2rem 0;
+    }
+
+    .hero-main-title {
+        font-size: 2rem;
+    }
+    
+    .cutting-gallery,
+    .drilling-gallery,
+    .works-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .form {
+        padding: 1.5rem;
+    }
+    
+    .floating-call-btn {
+        width: 50px;
+        height: 50px;
+        bottom: 20px;
+        right: 20px;
+    }
+}
